@@ -212,6 +212,33 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.06em; }
 .footer-links a small { display: block; margin-top: 3px; color: var(--quiet); font-size: .48rem; }
 .footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding: 17px 0 22px; border-top: 1px solid var(--line); color: var(--quiet); font-size: .53rem; }
 
+/* Android beta download */
+.beta-status { margin-bottom: 14px; color: var(--ink); font-size: .85rem; font-weight: 600; line-height: 1.5; }
+.download-help { max-width: 570px; margin: 14px 0 0; color: rgba(255,255,255,.72); font-size: .75rem; line-height: 1.7; }
+.download-help a { color: var(--orange-bright); text-decoration: underline; text-underline-offset: 3px; }
+.install-section { padding: 64px 0; }
+.install-section h2 { margin: 0; font-size: clamp(1.8rem, 3.4vw, 2.6rem); line-height: 1.1; }
+.install-section .steps-grid { margin-top: 34px; }
+.install-section .steps-grid p { max-width: 230px; font-size: .75rem; }
+
+/* Policy pages */
+.policy-header { border-bottom: 1px solid var(--line); }
+.policy-header .nav > a:last-child { color: var(--orange-bright); font-size: .75rem; font-weight: 600; }
+.policy { max-width: 780px; padding: 56px 0 80px; }
+.policy h1 { margin-bottom: 12px; font-size: clamp(2.1rem, 6vw, 3.2rem); line-height: 1.08; }
+.policy h2 { margin: 52px 0 16px; padding-top: 30px; border-top: 1px solid var(--line); font-size: clamp(1.45rem, 4vw, 1.9rem); line-height: 1.2; }
+.policy h3 { margin: 30px 0 10px; color: var(--orange-bright); font-size: 1rem; letter-spacing: -.02em; line-height: 1.4; }
+.policy p, .policy li, .policy td, .policy th { color: #cfcec6; font-size: .88rem; line-height: 1.75; overflow-wrap: break-word; }
+.policy p { margin-bottom: 14px; }
+.policy .policy-version { margin-bottom: 30px; color: var(--muted); font-size: .78rem; }
+.policy ul, .policy ol { margin: 0 0 16px; padding-left: 22px; }
+.policy li { margin-bottom: 7px; }
+.policy li::marker { color: var(--orange); }
+.policy p a, .policy li a, .policy td a { color: var(--orange-bright); text-decoration: underline; text-underline-offset: 3px; }
+.policy table { width: 100%; margin: 6px 0 20px; border-collapse: collapse; }
+.policy th, .policy td { padding: 11px 14px 11px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.policy th { color: var(--ink); font-size: .78rem; font-weight: 600; }
+
 @media (max-width: 1000px) {
   .nav-links { gap: 14px; font-size: .66rem; }
   .feature-grid { grid-template-columns: repeat(2, 1fr); }
@@ -272,6 +299,19 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.06em; }
   .final-cta { padding: 80px 0 60px; }
   .cta-content h2 { font-size: clamp(2.5rem, 10vw, 4rem); }
   .footer-main { grid-template-columns: 1fr; gap: 38px; padding-top: 46px; padding-bottom: 38px; }
+}
+
+@media (max-width: 600px) {
+  .contact-options { flex-direction: column; gap: 14px; font-size: .75rem; }
+  .contact-options a + a::before { content: none; }
+  .policy { padding: 38px 0 56px; }
+  .policy thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
+  .policy table, .policy tbody, .policy tr, .policy td { display: block; }
+  .policy tr { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .policy td { padding: 3px 0; border: 0; }
+  .policy td::before { display: block; color: var(--muted); font-size: .7rem; content: attr(data-label); }
+  .policy td:first-child { color: var(--ink); font-weight: 600; }
+  .policy td:first-child::before { content: none; }
 }
 
 @media (max-width: 420px) {
